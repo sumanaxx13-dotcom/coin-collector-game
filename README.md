@@ -4,7 +4,7 @@ A 2D arcade-style game where players navigate a character across the screen to c
 
 ---
 
-## 🎮 Gameplay & Features
+## Gameplay & Features
 
 - **Dynamic Spawning:** Coins and obstacles spawn randomly across the screen.
 - **Score Tracking:** Real-time score counter and high-score persistence using LocalStorage.
@@ -13,7 +13,7 @@ A 2D arcade-style game where players navigate a character across the screen to c
 
 ---
 
-## 🕹️ Controls
+## Controls
 
 | Action | Key (Desktop) |
 |---|---|
@@ -24,7 +24,7 @@ A 2D arcade-style game where players navigate a character across the screen to c
 
 ---
 
-## 🛠️ Built With
+## Built With
 
 - **HTML5 Canvas** - Game rendering and animations
 - **JavaScript (ES6+)** - Game loop, collision detection, and physics
@@ -32,7 +32,7 @@ A 2D arcade-style game where players navigate a character across the screen to c
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
